@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Eatery</string>
+    <string name="nextbutton">Next</string>
+    <string name="enjoy_restaurant">Enjoy Restaurant Quality Meals \n at Home</string>
+    <string name="design_by">Design By \n New Learner</string>
+    <string name="deliever_favorite_food">Deliever Favorite Food</string>
+    <string name="treasure_of_food">Treasure of Food</string>
+    <string name="login_to_your_account">Login To Your Account</string>
+    <string name="permission">To provide you with the best dining experience, we need to know your location.By enabing location serices, we can offer personalized restaurant recommendations based on your location.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="explore_your_favorite_food">Explore Your Favorite Food</string>
+    <string name="home">Home</string>
+    <string name="cart">Cart</string>
+    <string name="search">Search</string>
+    <string name="history">History</string>
+    <string name="profile">Profile</string>
+    <string name="recent_buy">Recent Buy</string>
+</resources>
